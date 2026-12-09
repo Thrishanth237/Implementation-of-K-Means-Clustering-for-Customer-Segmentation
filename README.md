@@ -33,8 +33,8 @@ To write a program to implement the K Means Clustering for Customer Segmentation
 ```
 /*
 Program to implement the K Means Clustering for Customer Segmentation.
-Developed by: LALENTIKA TWISHA M
-RegisterNumber:  212224220052
+Developed by: THRISHANTH E
+RegisterNumber:  212224230291
 */
 import pandas as pd
 import matplotlib.pyplot as plt
